@@ -1,0 +1,20 @@
+{
+  "name": "django",
+  "package": "django",
+  "version": "1.0.0",
+  "title": "مكتبة django — إطار الويب الشامل للغة APL",
+  "description": "إطار الويب الشامل. كلمات عربية للغة APL تلف حزمة django.",
+  "entry": "django_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "django"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "django"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-django"
+}
